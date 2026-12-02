@@ -1,12 +1,20 @@
 # Atlas Forge
 
-## Current download: 3.2.0 — Azimuth & Snapshot View
+## Current download: 3.2.1 — Live Rotation Sliders
 
-**[Download Atlas Forge 3.2.0 for Windows (ZIP)](https://github.com/tadblair/rpg/releases/download/v3.2.0/AtlasForge-3.2.0-windows-x64.zip)**
+**[Download Atlas Forge 3.2.1 for Windows (ZIP)](https://github.com/tadblair/rpg/releases/download/v3.2.1/AtlasForge-3.2.1-windows-x64.zip)**
 
-[Version 3.2.0 release notes](https://github.com/tadblair/rpg/releases/tag/v3.2.0) · [All releases](https://github.com/tadblair/rpg/releases)
+[Version 3.2.1 release notes](https://github.com/tadblair/rpg/releases/tag/v3.2.1) · [All releases](https://github.com/tadblair/rpg/releases)
 
 A Windows desktop RPG map editor with configurable grids, layered painting, starter textures, multi-tile objects, image imports, and local project saving.
+
+## Fixed in 3.2.1
+
+- Tilt and azimuth render continuously while you drag the sliders.
+- Releasing a slider keeps your zoom, without an automatic Fit jump. Use **Fit** to fit the whole board again.
+- Each slider drag is one undo step; redo restores the selected angle.
+
+Project format remains compatible with 3.2.0.
 
 ## Download and run
 
@@ -16,7 +24,7 @@ A Windows desktop RPG map editor with configurable grids, layered painting, star
 
 No developer tools, browser, or server are required. Do not open index.html.
 
-## New in 3.2.0: Azimuth and snapshot view
+## Azimuth and snapshot view
 
 1. Choose **Map view → Isometric 2D**.
 2. Set **Azimuth** from **0° to 359°** and **Viewing tilt** from **15° to 75°**, using the sliders or degree fields. The original view uses azimuth **45°** and tilt **30°**.
