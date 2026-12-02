@@ -1,36 +1,38 @@
 # Atlas Forge
 
-## Current download: 0.2.0 — Multi-tile objects
+## Current download: 3.0.0 — Isometric 2D
 
-**[Download Atlas Forge 0.2.0 for Windows (ZIP)](https://github.com/tadblair/rpg/releases/download/v0.2.0/AtlasForge-0.2.0-windows-x64.zip)**
+**[Download Atlas Forge 3.0.0 for Windows (ZIP, 155 MB)](https://github.com/tadblair/rpg/releases/download/v3.0.0/AtlasForge-3.0.0-windows-x64.zip)**
 
-[Version 0.2.0 release notes](https://github.com/tadblair/rpg/releases/tag/v0.2.0)
+[Version 3.0.0 release notes](https://github.com/tadblair/rpg/releases/tag/v3.0.0) · [All releases](https://github.com/tadblair/rpg/releases)
 
-New: place full-size images across multiple tiles, choose anchors, drag, resize, and delete objects. Older maps open automatically; new saves require version 0.2.0 or later.
-
-Download the application ZIP above, not GitHub’s automatic Source code archive.
-
-
-A Windows desktop RPG map editor with configurable grids, layered painting, starter textures, image imports, and local project saving.
-
+A Windows desktop RPG map editor with configurable grids, layered painting, starter textures, multi-tile objects, image imports, and local project saving.
 
 ## Download and run
 
+1. Download the application ZIP above, not GitHub’s automatic Source code archive or Code → Download ZIP.
+2. Extract the entire ZIP.
+3. Open **AtlasForge-win32-x64/AtlasForge.exe** and keep all accompanying files together.
 
-Get the Windows ZIP from [Releases](https://github.com/tadblair/rpg/releases). Extract the entire ZIP, then open **AtlasForge-win32-x64/AtlasForge.exe**. Keep all files together. No developer tools or browser are needed; do not open index.html.
+No developer tools, browser, or server are required. Do not open index.html.
 
+## New in 3.0.0: Isometric editing
 
-## Map editor preview
+Choose **Map view → Isometric 2D (2:1)** above the canvas. Overhead and angled views edit the same terrain, objects, and footprints.
 
+- Paint terrain and place, select, move, and resize multi-tile objects in either view.
+- Ground textures project onto the board; upright sprites stay vertical. Select rendering modes for painted assets and objects.
+- Upright sprites sort by ground depth within each layer. Layer order still takes priority.
+- PNG export uses the selected view without editing overlays.
 
-Includes painting, fill, rectangles, layers, undo/redo, zoom, PNG/JPG/WEBP imports, tile-sheet slicing, and PNG map export. Save projects locally as .atlas files. Save manually; autosave is not implemented. Gameplay systems are planned for later.
+Use artwork drawn for a matching angle: the projection cannot invent unseen building sides. This is a fixed 2D view, not a rotatable 3D camera. Complex building overlaps may require split artwork or separate layers.
 
+## Projects and assets
 
-Pixelorama 1.x PXO imports require RGBA mode and **Include blended** when saving in Pixelorama. Frames become separate paintable assets.
+Older maps open automatically. New saves use project format 3 and require **Atlas Forge 3.0.0 or newer**. Use Save as to keep copies for older versions.
 
+Import PNG, JPG, WEBP, or Pixelorama PXO artwork. PXO files require Pixelorama 1.x, RGBA mode, and **Include blended** when saving. Frames become separate assets.
 
-Paint terrain on Ground and transparent objects such as pines on Objects.
+Use **Place object (O)** for full-size artwork across multiple tiles and **Select / move (V)** to edit it. Optional grid snapping, adjustable anchors, and saved footprints are included. Footprints do not implement gameplay collision yet.
 
-
-The portable Windows x64 build is unsigned.
-
+The editor includes painting, fill, rectangles, layers, undo/redo, zoom, tile-sheet slicing, and local .atlas project saving. **Save manually; autosave is not implemented.** Gameplay systems are planned for later. The portable Windows x64 build is unsigned.
