@@ -1,20 +1,20 @@
 # Atlas Forge
 
-## Current download: 3.2.1 — Live Rotation Sliders
+## Current download: 3.3.0 — Perspective View
 
-**[Download Atlas Forge 3.2.1 for Windows (ZIP)](https://github.com/tadblair/rpg/releases/download/v3.2.1/AtlasForge-3.2.1-windows-x64.zip)**
+**[Download Atlas Forge 3.3.0 for Windows (ZIP)](https://github.com/tadblair/rpg/releases/download/v3.3.0/AtlasForge-3.3.0-windows-x64.zip)**
 
-[Version 3.2.1 release notes](https://github.com/tadblair/rpg/releases/tag/v3.2.1) · [All releases](https://github.com/tadblair/rpg/releases)
+[Version 3.3.0 release notes](https://github.com/tadblair/rpg/releases/tag/v3.3.0) · [All releases](https://github.com/tadblair/rpg/releases)
 
 A Windows desktop RPG map editor with configurable grids, layered painting, starter textures, multi-tile objects, image imports, and local project saving.
 
-## Fixed in 3.2.1
+## New in 3.3
 
-- Tilt and azimuth render continuously while you drag the sliders.
-- Releasing a slider keeps your zoom, without an automatic Fit jump. Use **Fit** to fit the whole board again.
-- Each slider drag is one undo step; redo restores the selected angle.
-
-Project format remains compatible with 3.2.0.
+- **Perspective view** makes the far edge narrower and distant upright sprites smaller.
+- Adjust **Perspective strength (1–100%)**, tilt, and azimuth with live previews while dragging.
+- Snapshot locks the selected camera settings while the map stays editable.
+- Painting, object placement, selection, dragging, and PNG export follow the perspective view.
+- Overhead and Isometric 2D remain available.
 
 ## Download and run
 
@@ -24,28 +24,25 @@ Project format remains compatible with 3.2.0.
 
 No developer tools, browser, or server are required. Do not open index.html.
 
-## Azimuth and snapshot view
+## Perspective, rotation, and snapshot view
 
-1. Choose **Map view → Isometric 2D**.
-2. Set **Azimuth** from **0° to 359°** and **Viewing tilt** from **15° to 75°**, using the sliders or degree fields. The original view uses azimuth **45°** and tilt **30°**.
-3. Click **Snapshot view** to lock both angles, then paint terrain or use **Place object** to add artwork. The map stays editable; snapshot does not flatten it into a background image.
-4. Choose **Unlock view** to change the angles again, or **Export PNG** to create a flat image of the chosen view.
+1. Choose **Map view → Perspective** for depth foreshortening, or **Isometric 2D** for parallel edges.
+2. Set **Azimuth** from **0° to 359°** and **Viewing tilt** from **15° to 75°**. In Perspective, adjust **Perspective strength** from **1–100%**; higher values create stronger depth.
+3. Click **Snapshot view** to lock the controls, then paint terrain or use **Place object** to add artwork. The snapshot does not flatten the map.
+4. Choose **Unlock view** to adjust the camera again, or **Export PNG** for a flat image of the selected view.
 
-Angles and snapshot lock state save with each map and support undo/redo. Overhead and angled views edit the same terrain, objects, and footprints.
+Sliders redraw during dragging. Releasing a slider keeps your zoom; use **Fit** to fit the board again. Each drag is one undo step. Camera settings and snapshot lock state save with each map. All views edit the same terrain, objects, and footprints.
 
-- Paint terrain and place, select, move, and resize multi-tile objects in either view.
-- Ground textures project onto the board; upright sprites stay vertical. Select rendering modes for painted assets and objects.
-- Upright sprites sort by ground depth for the selected azimuth within each layer. Layer order still takes priority.
-- PNG export uses the selected view, tilt, and azimuth without editing overlays.
+Ground textures and flat objects follow the projected plane. Upright sprites stay vertical and scale with distance in Perspective. They sort by ground depth within each layer; layer order still takes priority. PNG export omits editing overlays.
 
-Use artwork drawn for a matching angle. Changing azimuth repositions objects with the terrain, while upright sprites retain their artwork and dimensions. It cannot invent unseen building sides. Complex building overlaps may require split artwork or separate layers.
+Use artwork drawn for a matching angle. Changing the camera cannot invent unseen building sides. Complex overlaps may need split artwork or separate layers. Perspective ground rendering requires WebGL support.
 
 ## Projects and assets
 
-Older maps open automatically, retain their tilt, and receive azimuth 45°. New saves use project format 5 and require **Atlas Forge 3.2.0 or newer**. Use Save as to keep copies for older versions.
+Older maps open automatically and retain their existing views and angles. New saves use project format 6 and require **Atlas Forge 3.3 or newer**. Use **Save as** to keep copies for older versions.
 
 Import PNG, JPG, WEBP, or Pixelorama PXO artwork. PXO files require Pixelorama 1.x, RGBA mode, and **Include blended** when saving. Frames become separate assets.
 
-Use **Place object (O)** for full-size artwork across multiple tiles and **Select / move (V)** to edit it. Optional grid snapping, adjustable anchors, and saved footprints are included. Footprints do not implement gameplay collision yet.
+Use **Place object (O)** for full-size artwork across multiple tiles and **Select / move (V)** to edit it. Image dimensions do not need to be multiples of the tile size. Optional grid snapping, adjustable anchors, and saved footprints are included. Footprints do not implement gameplay collision yet.
 
 The editor includes painting, fill, rectangles, layers, undo/redo, zoom, tile-sheet slicing, and local .atlas project saving. **Save manually; autosave is not implemented.** Gameplay systems are planned for later. The portable Windows x64 build is unsigned.
